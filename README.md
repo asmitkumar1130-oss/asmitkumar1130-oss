@@ -1,6 +1,6 @@
 <div align="center">
 <div align="center">
-  <img src="banner1.png" width="100%" alt="Asmit Gupta Developer Banner"/>
+  <img src="banner1.png.jpeg" width="100%" alt="Asmit Gupta Developer Banner"/>
 </div>
 # 👋 Hey, I'm Asmit!
 
