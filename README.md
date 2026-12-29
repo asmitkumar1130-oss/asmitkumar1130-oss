@@ -1,5 +1,7 @@
 <div align="center">
-
+<div align="center">
+  <img src="./banner.png" width="100%" alt="Asmit Gupta Developer Banner"/>
+</div>
 # 👋 Hey, I'm Asmit!
 
 ### 💻 Python Developer | Web Development Enthusiast
@@ -65,3 +67,23 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/asmitkumar1130-oss">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ Thanks for visiting my profile!
+
+</div>
